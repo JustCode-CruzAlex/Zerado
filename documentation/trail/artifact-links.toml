@@ -1,0 +1,61 @@
+# FlowForge artifact links (ADR-0053 §2.5, #13621) — which committed document
+# is which blueprint role of which work node. The trail index rebuilds from
+# this file and work-nodes.toml on any clone; every link writer (`plans fire`,
+# `plans trail`, `trail link`, `feature emit`, `chart ratify`) writes it.
+# After a merge conflict here, `flowforge trail heal --check`.
+schema_version = 1
+
+[[link]]
+slug = "docs/adr/ADR-0001-zerado-foundational-architecture"
+work_id = "wk_3HN1HXJBYX"
+feature_work_id = "wk_3HN1HXJBYX"
+trail_role = "adr"
+source_path = "docs/adr/ADR-0001-zerado-foundational-architecture.md"
+source_rev = "6aa1fe82ace7bb9af6d998dc028ae41b31b6da1e"
+provider_ref = ""
+title = "Zerado foundational architecture — provider seam, persistence, navigation, Phase 4 sync, the open door, audio, themes, images, i18n"
+linked_at = "2026-12-09T01:55:51Z"
+
+[[link]]
+slug = "docs/blueprint/00-index"
+work_id = "wk_3HN1HXJBYX"
+feature_work_id = "wk_3HN1HXJBYX"
+trail_role = "requirements"
+source_path = "docs/blueprint/00-index.md"
+source_rev = "e7e8e02bdb9a32afea8465fd850c26c9de9f3975"
+provider_ref = ""
+title = "Zerado — the spine"
+linked_at = "2026-12-09T01:55:51Z"
+
+[[link]]
+slug = "docs/blueprint/09-erd"
+work_id = "wk_3HN1HXJBYX"
+feature_work_id = "wk_3HN1HXJBYX"
+trail_role = "chart"
+source_path = "docs/blueprint/09-erd.md"
+source_rev = "2ed10da1702bc2b9df365807dec1b22b5aadeaae"
+provider_ref = ""
+title = "Zerado — the data model"
+linked_at = "2026-12-09T01:55:51Z"
+
+[[link]]
+slug = "docs/blueprint/13-handoffs"
+work_id = "wk_3HN1HXJBYX"
+feature_work_id = "wk_3HN1HXJBYX"
+trail_role = "doc"
+source_path = "docs/blueprint/13-handoffs.md"
+source_rev = "eb9d27b2c7070f7bc47f4f7f932e18d66608c085"
+provider_ref = ""
+title = "Zerado — what this spine decides, and what it hands on"
+linked_at = "2026-12-09T01:55:51Z"
+
+[[link]]
+slug = "docs/design/screens/Z-04-library"
+work_id = "wk_3HN1HXJBYX"
+feature_work_id = "wk_3HN1HXJBYX"
+trail_role = "designer-mockup"
+source_path = "docs/design/screens/Z-04-library.md"
+source_rev = "b1663a8a824e7396ae7d8e57b5a1459009182286"
+provider_ref = ""
+title = "Zerado — Z-04 Library"
+linked_at = "2026-12-09T01:55:51Z"
